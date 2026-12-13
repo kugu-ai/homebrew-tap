@@ -3,7 +3,7 @@
 Install the [Kugu CLI & MCP server](https://kugu.ai/developers/cli/) on macOS or Linux:
 
 ```sh
-brew install musakurel/tap/kugu
+brew install kugu-ai/tap/kugu
 ```
 
 Verify installation:
