@@ -1,8 +1,8 @@
 class Kugu < Formula
   desc "Design 1320x2868 iPhone App Store screenshots from your terminal or MCP agent"
   homepage "https://kugu.ai/developers/cli/"
-  url "https://github.com/kugu-ai/kugu-cli/releases/download/v1.4.0/kuguai-cli-1.4.0.tgz"
-  sha256 "e8d843a3b53f7ccf915d45a9ac4093c4a4b1189d5cd5e3b7bd33d9cdb0be67c2"
+  url "https://github.com/kugu-ai/kugu-cli/releases/download/v1.4.1/kuguai-cli-1.4.1.tgz"
+  sha256 "d8347e91445066a7f32ccc6ffb5ab6a8675f9cbfa69658b80ca7ae30d96668d6"
   license "MIT"
 
   depends_on "node"
